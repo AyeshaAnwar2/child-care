@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | AURA Children's Care Services</title>
+    <meta name="description"
+        content="Learn about our mission, vision, and core values dedicated to providing safe and professional care to vulnerable children in the UK.">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Shared split section styles from Home */
+        .page-hero {
+            position: relative;
+            padding: 10rem 0 5rem;
+            background: url('assets/images/custom/about_mission.png') center/cover no-repeat;
+            text-align: center;
+        }
+
+        .page-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to bottom, rgba(18, 33, 51, 0.85) 0%, rgba(18, 33, 51, 0.7) 100%);
+            z-index: 1;
+        }
+
+        .page-hero .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .page-hero h1 {
+            font-size: 3.5rem;
+            color: white;
+            margin-bottom: 1rem;
+            text-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .breadcrumb {
+            color: rgba(255, 255, 255, 0.8);
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .breadcrumb a {
+            color: var(--secondary);
+        }
+
+        .split-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            min-height: 600px;
+        }
+
+        .split-image {
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        .split-content {
+            padding: 6rem 5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: var(--bg-white);
+        }
+
+        .split-content.bg-blue {
+            background: var(--primary);
+            color: white;
+        }
+
+        .split-content.bg-blue h2,
+        .split-content.bg-blue h3,
+        .split-content.bg-blue p,
+        .split-content.bg-blue .text-muted {
+            color: white;
+        }
+
+        .split-content.bg-gray {
+            background: var(--bg-light);
+        }
+
+        .tagline {
+            display: inline-block;
+            padding: 0.5rem 1.5rem;
+            background: var(--primary-light);
+            color: var(--primary);
+            border-radius: var(--radius-full);
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 1.5rem;
+            width: fit-content;
+        }
+
+        @media (max-width: 992px) {
+            .split-section {
+                grid-template-columns: 1fr;
+            }
+
+            .split-image {
+                min-height: 400px;
+            }
+
+            .split-content {
+                padding: 4rem 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="AURA Logo"
+                    onerror="this.src='https://placehold.co/100x100/4e8bc1/FFF?text=AURA&font=Outfit'">
+                <span>AURA <span class="logo-sub">Children's Care Services</span></span>
+            </a>
+            <button class="mobile-toggle" aria-label="Toggle Navigation"><i class="fas fa-bars"></i></button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About Us</a></li>
+                <li><a href="services.html">Our Services</a></li>
+                <li><a href="approach.html">Care Standards</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Premium Page Banner -->
+    <section class="page-hero">
+        <div class="container fade-in-up">
+            <h1>About Us</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / <span>About Us</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dedicated Mission & Vision Section (Alternating Split) -->
+    <section>
+        <!-- Mission Row -->
+        <div class="split-section">
+            <div class="split-image" style="background-image: url('assets/images/custom/about_mission.png');"></div>
+            <div class="split-content bg-gray fade-in-up">
+                <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                    <div
+                        style="width: 50px; height: 50px; background: var(--primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; box-shadow: var(--shadow-sm);">
+                        <i class="fas fa-flag"></i>
+                    </div>
+                    <span class="tagline" style="margin: 0;">Our Mission</span>
+                </div>
+                <h2 style="font-size: 2.8rem; margin-bottom: 1.5rem; line-height: 1.1;">Guided by Compassion &
+                    Protection</h2>
+                <p class="text-muted" style="font-size: 1.15rem; margin-bottom: 1.5rem; line-height: 1.7;">To provide
+                    absolute protection, unwavering support, and a nurturing home environment for vulnerable children.
+                    We stabilize high-risk behaviors and uncover the root causes of trauma through individualized,
+                    compassion-focused therapy.</p>
+                <div
+                    style="border-left: 4px solid var(--primary); padding-left: 1.5rem; margin-top: 2rem; background: white; padding: 1.5rem; border-radius: var(--radius-sm); box-shadow: var(--shadow-sm);">
+                    <p
+                        style="font-size: 1.15rem; font-style: italic; color: var(--text-heading); font-weight: 500; margin: 0;">
+                        "Ensuring every child we care for aspires to reach their full potential."</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Vision Row -->
+        <div class="split-section">
+            <div class="split-content bg-blue fade-in-up" style="order: 1;">
+                <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                    <div
+                        style="width: 50px; height: 50px; background: white; color: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; box-shadow: var(--shadow-sm);">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <span class="tagline" style="margin: 0; background: rgba(255,255,255,0.2); color: white;">Our
+                        Vision</span>
+                </div>
+                <h2 style="font-size: 2.8rem; margin-bottom: 1.5rem; line-height: 1.1; color: white;">A Foundation for
+                    the Future</h2>
+                <p style="font-size: 1.15rem; margin-bottom: 1.5rem; line-height: 1.7; color: rgba(255,255,255,0.9);">A
+                    future where every child, regardless of their past trauma or challenges, is empowered to reach their
+                    full potential. We envision seamless, safe reintegration into their communities, equipped with the
+                    resilience and education to thrive as independent adults.</p>
+                <ul style="list-style: none; margin-top: 2rem; color: white;">
+                    <li
+                        style="display: flex; align-items: flex-start; gap: 1rem; margin-bottom: 1.25rem; font-size: 1.1rem;">
+                        <i class="fas fa-check-circle" style="color: var(--secondary); margin-top: 4px;"></i>
+                        Empowered independent futures
+                    </li>
+                    <li style="display: flex; align-items: flex-start; gap: 1rem; font-size: 1.1rem;">
+                        <i class="fas fa-check-circle" style="color: var(--secondary); margin-top: 4px;"></i>
+                        Safe community reintegration
+                    </li>
+                </ul>
+            </div>
+            <!-- Vision Image on Right -->
+            <div class="split-image" style="background-image: url('assets/images/custom/vision_tree.png'); order: 2;">
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Values Section -->
+    <section class="bg-primary" style="padding: 6rem 0; color: white;">
+        <div class="container">
+            <div class="text-center fade-in-up" style="margin-bottom: 4rem;">
+                <span class="tagline" style="background: rgba(255,255,255,0.2); color: white;">Core Values</span>
+                <h2 style="color: white; font-size: 2.5rem; margin-top: 1rem;">The Principles That Guide Us</h2>
+            </div>
+
+            <div class="grid grid-3 fade-in-up">
+                <div class="card"
+                    style="background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); text-align: center;">
+                    <div class="card-icon"
+                        style="margin: 0 auto 1.5rem auto; background: white; color: var(--primary);"><i
+                            class="fas fa-shield-alt"></i></div>
+                    <h4 style="color: white; font-size: 1.25rem;">Safety & Security</h4>
+                    <p style="margin-top: 1rem; color: #e2e8f0; font-size: 0.95rem;">Uncompromising commitment to a
+                        secure environment, protecting young people from harm and providing peace of mind to
+                        authorities.</p>
+                </div>
+                <div class="card"
+                    style="background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); text-align: center;">
+                    <div class="card-icon"
+                        style="margin: 0 auto 1.5rem auto; background: white; color: var(--primary);"><i
+                            class="fas fa-hand-holding-heart"></i></div>
+                    <h4 style="color: white; font-size: 1.25rem;">Compassion Focus</h4>
+                    <p style="margin-top: 1rem; color: #e2e8f0; font-size: 0.95rem;">Employing compassion-focused
+                        practices, seeking to deeply understand individual trauma beneath behaviors.</p>
+                </div>
+                <div class="card"
+                    style="background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); text-align: center;">
+                    <div class="card-icon"
+                        style="margin: 0 auto 1.5rem auto; background: white; color: var(--primary);"><i
+                            class="fas fa-star"></i></div>
+                    <h4 style="color: white; font-size: 1.25rem;">UK Compliance</h4>
+                    <p style="margin-top: 1rem; color: #e2e8f0; font-size: 0.95rem;">Dedicated to maintaining the
+                        highest standard of care according to UK Government regulations and Ofsted inspection criteria.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership / Trustees Section -->
+    <section class="bg-white" style="padding: 6rem 0;">
+        <div class="container fade-in-up">
+            <div class="text-center" style="margin-bottom: 4rem;">
+                <span class="tagline">Our Leadership</span>
+                <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Board of Trustees & Directors</h2>
+                <p class="text-muted" style="max-width: 600px; margin: 0 auto;">Our dedicated leadership team brings
+                    together decades of expertise in social care, child psychology, and safeguarding to ensure AURA
+                    remains a beacon of excellence.</p>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2.5rem;">
+
+                <!-- Team Member -->
+                <div style="text-align: center;">
+                    <div
+                        style="width: 200px; height: 200px; margin: 0 auto 1.5rem; border-radius: 50%; overflow: hidden; box-shadow: var(--shadow-md); border: 4px solid white;">
+                        <img src="assets/images/custom/team_1.png" alt="Sarah Jenkins"
+                            style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s ease;">
+                    </div>
+                    <h3 style="font-size: 1.25rem; margin-bottom: 0.25rem; color: var(--text-heading);">Dr. Sarah
+                        Jenkins</h3>
+                    <p style="color: var(--primary); font-weight: 500; font-size: 0.95rem; margin-bottom: 1rem;">
+                        Clinical Director</p>
+                    <p class="text-muted" style="font-size: 0.9rem;">With 20+ years in child psychology, Dr. Jenkins
+                        oversees our clinical interventions and therapeutic frameworks.</p>
+                </div>
+
+                <!-- Team Member -->
+                <div style="text-align: center;">
+                    <div
+                        style="width: 200px; height: 200px; margin: 0 auto 1.5rem; border-radius: 50%; overflow: hidden; box-shadow: var(--shadow-md); border: 4px solid white;">
+                        <img src="assets/images/custom/team_2.png" alt="David O'Connor"
+                            style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s ease;">
+                    </div>
+                    <h3 style="font-size: 1.25rem; margin-bottom: 0.25rem; color: var(--text-heading);">David O'Connor
+                    </h3>
+                    <p style="color: var(--primary); font-weight: 500; font-size: 0.95rem; margin-bottom: 1rem;">Head of
+                        Safeguarding</p>
+                    <p class="text-muted" style="font-size: 0.9rem;">Former social worker and policy advisor, David
+                        ensures strict adherence to all Ofsted and DfE statutory guidelines.</p>
+                </div>
+
+                <!-- Team Member -->
+                <div style="text-align: center;">
+                    <div
+                        style="width: 200px; height: 200px; margin: 0 auto 1.5rem; border-radius: 50%; overflow: hidden; box-shadow: var(--shadow-md); border: 4px solid white;">
+                        <img src="assets/images/custom/team_3.png" alt="Amina Patel"
+                            style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s ease;">
+                    </div>
+                    <h3 style="font-size: 1.25rem; margin-bottom: 0.25rem; color: var(--text-heading);">Amina Patel</h3>
+                    <p style="color: var(--primary); font-weight: 500; font-size: 0.95rem; margin-bottom: 1rem;">
+                        Operations Manager</p>
+                    <p class="text-muted" style="font-size: 0.9rem;">Amina drives the daily excellence of our
+                        residential homes, focusing on staff training and holistic development programs.</p>
+                </div>
+
+            </div>
+
+            <style>
+                /* Remove group pseudo error and add hover */
+                div[style*="text-align: center;"]:hover img {
+                    transform: scale(1.05);
+                }
+            </style>
+        </div>
+    </section>
+
+    <!-- Success Stories / Impact Section -->
+    <section class="split-section" style="margin-top: 5rem;">
+        <div class="split-image" style="background-image: url('assets/images/custom/success_story.png');"></div>
+        <div class="split-content bg-white fade-in-up">
+            <span class="tagline">Our Impact</span>
+            <h2 style="font-size: 2.8rem; margin-bottom: 1.5rem; line-height: 1.1;">Stories of Resilience & Growth</h2>
+            <p class="text-muted" style="font-size: 1.1rem; margin-bottom: 1.5rem;">While we fiercely protect the
+                privacy of every young person in our care, the success of our interventions speaks volumes. Our true
+                goal is to see every resident securely transition into safe, independent, and fulfilling lives.</p>
+
+            <div
+                style="background: var(--bg-light); padding: 2rem; border-radius: var(--radius-md); border-left: 4px solid var(--primary); position: relative; margin-top: 2rem;">
+                <i class="fas fa-quote-left"
+                    style="position: absolute; top: -15px; left: 20px; font-size: 2rem; color: var(--primary);"></i>
+                <p style="font-size: 1.1rem; font-style: italic; margin-bottom: 1rem; position: relative; z-index: 2;">
+                    "When they first arrived, they were entirely disconnected and exhibiting highly risky behavior. Now,
+                    two years later, they are thriving in a mainstream college environment and feel safe in their own
+                    skin. AURA's compassionate boundaries saved them."</p>
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <div
+                        style="width: 40px; height: 40px; background: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold;">
+                        SW</div>
+                    <div>
+                        <h4 style="margin: 0; font-size: 1rem;">Social Worker</h4>
+                        <p class="text-muted" style="margin: 0; font-size: 0.85rem;">Local Authority Feedback</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="index.html" class="logo footer-logo">
+                    <img src="assets/images/logo.png" alt="AURA Logo" style="filter: brightness(0) invert(1);"
+                        onerror="this.src='https://placehold.co/100x100/ffffff/4e8bc1?text=AURA&font=Outfit'">
+                    <span>AURA <span class="logo-sub">Children's Care Services</span></span>
+                </a>
+                <p>Providing professional, compliant, and compassionate residential care to vulnerable children and
+                    adolescents in the United Kingdom.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Our Services</a></li>
+                    <li><a href="approach.html">Care Standards</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer-title">Our Focus</h4>
+                <ul class="footer-links">
+                    <li><a href="services.html">Residential Care</a></li>
+                    <li><a href="services.html">Emotional Support</a></li>
+                    <li><a href="services.html">Education</a></li>
+                    <li><a href="approach.html">Safeguarding</a></li>
+                    <li><a href="approach.html">Compliance</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer-title">Contact</h4>
+                <ul class="footer-contact">
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Care House Lane,<br>London, UK W1A 1AA</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+44 20 7946 0958</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <span>enquiries@auracare.org.uk</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 AURA Children's Care Services. All rights reserved. Operating under UK Government Care
+                    Standards.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>

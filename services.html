@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services & Facilities | AURA Children's Care Services</title>
+    <meta name="description"
+        content="Discover AURA's comprehensive residential children's care, emotional support, and educational facilities.">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .page-hero {
+            position: relative;
+            padding: 10rem 0 5rem;
+            background: url('assets/images/custom/services_bed.png') center/cover no-repeat;
+            text-align: center;
+        }
+
+        .page-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to bottom, rgba(18, 33, 51, 0.85) 0%, rgba(18, 33, 51, 0.7) 100%);
+            z-index: 1;
+        }
+
+        .page-hero .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .page-hero h1 {
+            font-size: 3.5rem;
+            color: white;
+            margin-bottom: 1rem;
+            text-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .breadcrumb {
+            color: rgba(255, 255, 255, 0.8);
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .breadcrumb a {
+            color: var(--secondary);
+        }
+
+        .split-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            min-height: 600px;
+        }
+
+        .split-image {
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        .split-content {
+            padding: 6rem 5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: var(--bg-white);
+        }
+
+        .split-content.bg-gray {
+            background: var(--bg-light);
+        }
+
+        .split-content.bg-blue {
+            background: var(--primary);
+            color: white;
+        }
+
+        .split-content.bg-blue h2,
+        .split-content.bg-blue h3,
+        .split-content.bg-blue p,
+        .split-content.bg-blue .text-muted {
+            color: white;
+        }
+
+        .tagline {
+            display: inline-block;
+            padding: 0.5rem 1.5rem;
+            background: var(--primary-light);
+            color: var(--primary);
+            border-radius: var(--radius-full);
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 1.5rem;
+            width: fit-content;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .service-block {
+            padding: 2.5rem;
+            background: white;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-md);
+            border-top: 4px solid var(--primary);
+            transition: var(--transition);
+        }
+
+        .service-block:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        @media (max-width: 992px) {
+            .split-section {
+                grid-template-columns: 1fr;
+            }
+
+            .split-image {
+                min-height: 400px;
+            }
+
+            .split-content {
+                padding: 4rem 2rem;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="AURA Logo"
+                    onerror="this.src='https://placehold.co/100x100/4e8bc1/FFF?text=AURA&font=Outfit'">
+                <span>AURA <span class="logo-sub">Children's Care Services</span></span>
+            </a>
+            <button class="mobile-toggle" aria-label="Toggle Navigation"><i class="fas fa-bars"></i></button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html" class="active">Our Services</a></li>
+                <li><a href="approach.html">Care Standards</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Premium Page Banner -->
+    <section class="page-hero">
+        <div class="container fade-in-up">
+            <h1>Our Services & Facilities</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / <span>Services</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="container bg-light"
+        style="padding: 6rem 1.5rem; border-radius: var(--radius-lg); margin-top: -3rem; position: relative; z-index: 10; box-shadow: var(--shadow-lg);">
+        <div class="text-center fade-in-up" style="max-width: 800px; margin: 0 auto;">
+            <span class="tagline">Comprehensive Care</span>
+            <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem;">Holistic Child-Centered Interventions</h2>
+            <p class="text-muted" style="font-size: 1.15rem;">We offer a structured program of interventions combining
+                outstanding living arrangements with expert emotional, psychological, and educational support.</p>
+        </div>
+
+        <div class="services-grid fade-in-up">
+            <!-- Service 1 -->
+            <div class="service-block">
+                <div class="service-icon"><i class="fas fa-home"></i></div>
+                <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Residential Care</h3>
+                <p class="text-muted">AURA provides secure, comfortable, and highly structured accommodation. Our homes
+                    feature private, personalized bedrooms, safe recreational zones, and promote an engaging, normalized
+                    daily family routine crucial for stability.</p>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="service-block">
+                <div class="service-icon"><i class="fas fa-heartbeat"></i></div>
+                <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Emotional Support</h3>
+                <p class="text-muted">High-risk behaviors require deep specialized care. Our residents have access to
+                    clinical psychologists and behavioral specialists who construct customized recovery strategies using
+                    Compassion Focused Therapy.</p>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="service-block">
+                <div class="service-icon"><i class="fas fa-graduation-cap"></i></div>
+                <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Education & Development</h3>
+                <p class="text-muted">Education is power. We ensure every child receives personalized learning programs
+                    aligned with the National Curriculum, offering both academic and vocational pathways in
+                    well-equipped on-site classrooms.</p>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="service-block">
+                <div class="service-icon"><i class="fas fa-users-cog"></i></div>
+                <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Expert Staff Supervision</h3>
+                <p class="text-muted">A thoroughly vetted team of residential care workers offers round-the-clock
+                    intensive supervision. Trained constantly in de-escalation and safeguarding, they act as safe
+                    boundaries and trusted mentors.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safe Environment Split -->
+    <section class="split-section" style="margin-top: 5rem;">
+        <div class="split-image" style="background-image: url('assets/images/custom/services_bed.png');"></div>
+        <div class="split-content bg-gray fade-in-up">
+            <span class="tagline">Our Facilities</span>
+            <h2 style="font-size: 2.8rem; margin-bottom: 1.5rem; line-height: 1.1;">A Safe & Structured Environment</h2>
+            <p class="text-muted" style="font-size: 1.1rem; margin-bottom: 1.5rem;">The physical environment at AURA is
+                fundamentally designed to provide physical sanctuary without feeling overly institutional. Every element
+                is constructed for safety while retaining warmth.</p>
+
+            <ul style="list-style: none; display: grid; gap: 1.25rem; font-size: 1.1rem; color: var(--text-main);">
+                <li style="display: flex; align-items: flex-start; gap: 1rem;">
+                    <i class="fas fa-check-circle text-primary" style="margin-top: 5px;"></i>
+                    Private, personalized bedrooms reflecting respect for individual space.
+                </li>
+                <li style="display: flex; align-items: flex-start; gap: 1rem;">
+                    <i class="fas fa-check-circle text-primary" style="margin-top: 5px;"></i>
+                    Secure, monitored perimeter integrated inconspicuously into beautiful gardens.
+                </li>
+                <li style="display: flex; align-items: flex-start; gap: 1rem;">
+                    <i class="fas fa-check-circle text-primary" style="margin-top: 5px;"></i>
+                    Comfortable communal dining and lounge spaces that encourage social development.
+                </li>
+                <li style="display: flex; align-items: flex-start; gap: 1rem;">
+                    <i class="fas fa-check-circle text-primary" style="margin-top: 5px;"></i>
+                    Specialized consultation and therapy rooms for discrete, focused psychological work.
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Photo Gallery -->
+    <section class="bg-white" style="padding: 6rem 0; border-top: 1px solid var(--border-color);">
+        <div class="container fade-in-up">
+            <div class="text-center" style="margin-bottom: 4rem;">
+                <span class="tagline">Inside AURA</span>
+                <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Experience Our Environment</h2>
+                <p class="text-muted" style="max-width: 600px; margin: 0 auto;">We believe that a beautiful,
+                    comfortable, and normalized environment is essential for healing and growth. Take a look inside our
+                    premium facilities.</p>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem;">
+                <div
+                    style="position: relative; overflow: hidden; border-radius: var(--radius-md); box-shadow: var(--shadow-md); aspect-ratio: 4/3;">
+                    <img src="assets/images/custom/gallery_lounge.png" alt="Comfortable Lounge Area"
+                        style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                    <div
+                        style="position: absolute; bottom: 0; left: 0; width: 100%; padding: 1.5rem; background: linear-gradient(to top, rgba(18,33,51,0.9), transparent); color: white;">
+                        <h4 style="margin: 0; font-size: 1.25rem;">Communal Lounge</h4>
+                        <p style="margin: 0; font-size: 0.9rem; opacity: 0.9;">A cozy, safe space for relaxation and
+                            connection.</p>
+                    </div>
+                </div>
+
+                <div
+                    style="position: relative; overflow: hidden; border-radius: var(--radius-md); box-shadow: var(--shadow-md); aspect-ratio: 4/3;">
+                    <img src="assets/images/custom/gallery_dining.png" alt="Bright Dining Area"
+                        style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                    <div
+                        style="position: absolute; bottom: 0; left: 0; width: 100%; padding: 1.5rem; background: linear-gradient(to top, rgba(18,33,51,0.9), transparent); color: white;">
+                        <h4 style="margin: 0; font-size: 1.25rem;">Family Dining</h4>
+                        <p style="margin: 0; font-size: 0.9rem; opacity: 0.9;">Encouraging routine and healthy social
+                            habits.</p>
+                    </div>
+                </div>
+
+                <div
+                    style="position: relative; overflow: hidden; border-radius: var(--radius-md); box-shadow: var(--shadow-md); aspect-ratio: 4/3;">
+                    <img src="assets/images/custom/gallery_garden.png" alt="Secure Play Garden"
+                        style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                    <div
+                        style="position: absolute; bottom: 0; left: 0; width: 100%; padding: 1.5rem; background: linear-gradient(to top, rgba(18,33,51,0.9), transparent); color: white;">
+                        <h4 style="margin: 0; font-size: 1.25rem;">Secure Gardens</h4>
+                        <p style="margin: 0; font-size: 0.9rem; opacity: 0.9;">Lush, safe outdoor areas for recreation
+                            and peace.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Note on hover effect handled via inline styles for simplicity, but a generic class would be better -->
+            <style>
+                div[style*="aspect-ratio: 4/3"]:hover img {
+                    transform: scale(1.05);
+                }
+            </style>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="index.html" class="logo footer-logo">
+                    <img src="assets/images/logo.png" alt="AURA Logo" style="filter: brightness(0) invert(1);"
+                        onerror="this.src='https://placehold.co/100x100/ffffff/4e8bc1?text=AURA&font=Outfit'">
+                    <span>AURA <span class="logo-sub">Children's Care Services</span></span>
+                </a>
+                <p>Providing professional, compliant, and compassionate residential care to vulnerable children and
+                    adolescents in the United Kingdom.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Our Services</a></li>
+                    <li><a href="approach.html">Care Standards</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer-title">Our Focus</h4>
+                <ul class="footer-links">
+                    <li><a href="services.html">Residential Care</a></li>
+                    <li><a href="services.html">Emotional Support</a></li>
+                    <li><a href="services.html">Education</a></li>
+                    <li><a href="approach.html">Safeguarding</a></li>
+                    <li><a href="approach.html">Compliance</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer-title">Contact</h4>
+                <ul class="footer-contact">
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Care House Lane,<br>London, UK W1A 1AA</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+44 20 7946 0958</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <span>enquiries@auracare.org.uk</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 AURA Children's Care Services. All rights reserved. Operating under UK Government Care
+                    Standards.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>

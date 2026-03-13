@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | AURA Children's Care Services</title>
+    <meta name="description"
+        content="Get in touch with AURA Children's Care Services. Contact our UK-based team for admissions, professional inquiries, or general questions.">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .page-hero {
+            position: relative;
+            padding: 10rem 0 5rem;
+            background: url('assets/images/custom/contact_hero.png') center/cover no-repeat;
+            text-align: center;
+        }
+
+        .page-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to bottom, rgba(18, 33, 51, 0.85) 0%, rgba(18, 33, 51, 0.7) 100%);
+            z-index: 1;
+        }
+
+        .page-hero .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .page-hero h1 {
+            font-size: 3.5rem;
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        .breadcrumb {
+            color: rgba(255, 255, 255, 0.8);
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .breadcrumb a {
+            color: var(--secondary);
+        }
+
+        .contact-form {
+            background: white;
+            padding: 3rem;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-xl);
+            position: relative;
+            top: -4rem;
+            /* Overlaps hero section */
+            border: 1px solid var(--border-color);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--text-heading);
+            font-weight: 500;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 0.875rem 1rem;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            background-color: var(--bg-light);
+            transition: var(--transition);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary);
+            background-color: white;
+            box-shadow: 0 0 0 3px var(--primary-light);
+        }
+
+        .contact-info-card {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+            padding: 1.5rem;
+            background: white;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+            border-left: 4px solid var(--primary);
+            transition: var(--transition);
+        }
+
+        .contact-info-card:hover {
+            transform: translateX(5px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .contact-info-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--primary-light);
+            color: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            flex-shrink: 0;
+        }
+
+        @media (max-width: 992px) {
+            .contact-form {
+                top: 0;
+                margin-top: 3rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .contact-form {
+                padding: 2rem 1.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-light">
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="AURA Logo"
+                    onerror="this.src='https://placehold.co/100x100/4e8bc1/FFF?text=AURA&font=Outfit'">
+                <span>AURA <span class="logo-sub">Children's Care Services</span></span>
+            </a>
+            <button class="mobile-toggle" aria-label="Toggle Navigation"><i class="fas fa-bars"></i></button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Our Services</a></li>
+                <li><a href="approach.html">Care Standards</a></li>
+                <li><a href="contact.html" class="active">Contact Us</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Premium Page Banner -->
+    <section class="page-hero">
+        <div class="container fade-in-up" style="padding-bottom: 3rem;">
+            <h1>Get In Touch</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / <span>Contact</span>
+            </div>
+            <p style="color: rgba(255,255,255,0.8); max-width: 600px; margin: 1.5rem auto 0; font-size: 1.1rem;">
+                Partnering with local authorities and professionals to build safer futures.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="container" style="padding-bottom: 6rem;">
+        <div class="grid grid-2 fade-in-up" style="gap: 4rem; align-items: flex-start;">
+
+            <!-- Contact Details -->
+            <div style="padding-top: 2rem;">
+                <span class="tagline">Partner With Us</span>
+                <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem;">Secure & Confidential Enquiries</h2>
+                <p class="text-muted" style="margin-bottom: 3rem; font-size: 1.1rem;">Whether you are representing a
+                    local authority, searching for placement admissions, or require more details regarding our secure
+                    residential care standards, our management team is ready to assist you.</p>
+
+                <div class="contact-info-card">
+                    <div class="contact-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div>
+                        <h4 style="margin-bottom: 0.25rem;">Our Central Office</h4>
+                        <p class="text-muted">123 Care House Lane,<br>London, UK W1A 1AA</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-card">
+                    <div class="contact-info-icon"><i class="fas fa-phone-alt"></i></div>
+                    <div>
+                        <h4 style="margin-bottom: 0.25rem;">Call Admissions</h4>
+                        <p class="text-muted">+44 20 7946 0958<br><span style="font-size: 0.85rem;">Mon-Fri: 9:00 AM -
+                                5:00 PM</span></p>
+                    </div>
+                </div>
+
+                <div class="contact-info-card">
+                    <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+                    <div>
+                        <h4 style="margin-bottom: 0.25rem;">Email Enquiries</h4>
+                        <p class="text-muted">enquiries@auracare.org.uk</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form">
+                <h3 style="margin-bottom: 2rem; color: var(--primary);">Determine a Placement</h3>
+                <form action="#" method="POST"
+                    onsubmit="event.preventDefault(); alert('Thank you for contacting AURA. We will respond securely and promptly.');">
+                    <div class="form-group">
+                        <label class="form-label" for="name">Representative Name</label>
+                        <input type="text" id="name" class="form-control" placeholder="Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="authority">Local Authority / Organization</label>
+                        <input type="text" id="authority" class="form-control"
+                            placeholder="e.g. Manchester City Council" required>
+                    </div>
+                    <div class="form-group" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                        <div>
+                            <label class="form-label" for="email">Professional Email</label>
+                            <input type="email" id="email" class="form-control" placeholder="name@gov.uk" required>
+                        </div>
+                        <div>
+                            <label class="form-label" for="phone">Direct Number</label>
+                            <input type="tel" id="phone" class="form-control" placeholder="020 7946 0958">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="subject">Nature of Enquiry</label>
+                        <select id="subject" class="form-control" required>
+                            <option value="">Select an option...</option>
+                            <option value="placement">Placement Admissions Query</option>
+                            <option value="standards">Care Standards Documentation</option>
+                            <option value="career">Recruitment / Professional Career</option>
+                            <option value="other">General Enquiry</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="message">Secure Message Details</label>
+                        <textarea id="message" class="form-control" rows="4"
+                            placeholder="Please outline the nature of your request..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary"
+                        style="width: 100%; font-size: 1.1rem; padding: 1rem;">Submit Secure Enquiry <i
+                            class="fas fa-lock" style="margin-left: 0.5rem;"></i></button>
+                    <p style="text-align: center; margin-top: 1rem; font-size: 0.8rem; color: var(--text-muted);"><i
+                            class="fas fa-info-circle"></i> Your data is transmitted securely in compliance with UK
+                        GDPR.</p>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="bg-white" style="padding: 5rem 0; border-top: 1px solid var(--border-color);">
+        <div class="container fade-in-up">
+            <div class="text-center" style="margin-bottom: 4rem;">
+                <span class="tagline">Common Queries</span>
+                <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Frequently Asked Questions</h2>
+            </div>
+
+            <div style="max-width: 800px; margin: 0 auto; display: grid; gap: 1.5rem;">
+                <div
+                    style="background: var(--bg-light); padding: 2rem; border-radius: var(--radius-md); border-left: 4px solid var(--primary);">
+                    <h4 style="font-size: 1.25rem; margin-bottom: 0.75rem;">How quickly can you process an emergency
+                        placement?</h4>
+                    <p class="text-muted" style="margin: 0;">We have a dedicated on-call admissions team. Emergency
+                        placement requests can often be assessed and processed within 24 hours, subject to immediate
+                        risk assessment compatibility.</p>
+                </div>
+                <div
+                    style="background: var(--bg-light); padding: 2rem; border-radius: var(--radius-md); border-left: 4px solid var(--primary);">
+                    <h4 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Are families permitted to visit the
+                        residents?</h4>
+                    <p class="text-muted" style="margin: 0;">Yes, family contact is heavily encouraged when it aligns
+                        with the young person's tailored care plan and existing legal safeguarding parameters. We
+                        facilitate supervised and unsupervised visits.</p>
+                </div>
+                <div
+                    style="background: var(--bg-light); padding: 2rem; border-radius: var(--radius-md); border-left: 4px solid var(--primary);">
+                    <h4 style="font-size: 1.25rem; margin-bottom: 0.75rem;">What documentation is required for a
+                        referral?</h4>
+                    <p class="text-muted" style="margin: 0;">We typically require the most recent LAC documents, risk
+                        assessments, chronologies, and any current EHCP or psychological reports to ensure we can meet
+                        the young person's needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="index.html" class="logo footer-logo">
+                    <img src="assets/images/logo.png" alt="AURA Logo" style="filter: brightness(0) invert(1);"
+                        onerror="this.src='https://placehold.co/100x100/ffffff/4e8bc1?text=AURA&font=Outfit'">
+                    <span>AURA <span class="logo-sub">Children's Care Services</span></span>
+                </a>
+                <p>Providing professional, compliant, and compassionate residential care to vulnerable children and
+                    adolescents in the United Kingdom.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Our Services</a></li>
+                    <li><a href="approach.html">Care Standards</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer-title">Our Focus</h4>
+                <ul class="footer-links">
+                    <li><a href="services.html">Residential Care</a></li>
+                    <li><a href="services.html">Emotional Support</a></li>
+                    <li><a href="services.html">Education</a></li>
+                    <li><a href="approach.html">Safeguarding</a></li>
+                    <li><a href="approach.html">Compliance</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer-title">Contact</h4>
+                <ul class="footer-contact">
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Care House Lane,<br>London, UK W1A 1AA</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+44 20 7946 0958</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <span>enquiries@auracare.org.uk</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 AURA Children's Care Services. All rights reserved. Operating under UK Government Care
+                    Standards.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
